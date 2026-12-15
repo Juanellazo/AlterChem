@@ -1,0 +1,56 @@
+name: Build GeoChemImp (Windows + Linux)
+
+# Compila GeoChemImp en runners de Windows y Linux y adjunta ambos
+# binarios como artifacts. Se lanza a mano (Actions > Build > Run workflow)
+# o con un tag v*.
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pyinstaller
+
+      - name: Compilar con PyInstaller
+        run: pyinstaller GeoChemImp.spec --noconfirm
+
+      - name: Publicar artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: geochimimp-warren-windows-x64
+          path: dist/GeoChemImp.exe
+
+  build-linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pyinstaller
+
+      - name: Compilar con PyInstaller
+        run: pyinstaller GeoChemImp.spec --noconfirm
+
+      - name: Publicar artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: geochimimp-warren-linux-x64
+          path: dist/GeoChemImp

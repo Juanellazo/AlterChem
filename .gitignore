@@ -1,0 +1,16 @@
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# Python
+__pycache__/
+*.pyc
+# Archivos internos / del sistema
+BITACORA.md
+.directory
+.stfolder/
+# Compañeros de la carpeta scripts/Diagrama Warren (no van al repo)
+/warren index.py
+/geoquimica_simple.csv
+/vista_previa_gui.png
