@@ -7,7 +7,7 @@ de datos de ejemplo (`geoquimica_simple.csv`) ya cargada y graficada.
 
 ```
 ┌────────────────────────────────────────────────────────────┐
-│ GeoChemImp                                                 │
+│ AlterChem                                                 │
 ├────────────────────────────────────────────────────────────┤
 │ Archivo   Edicion   Opciones   Ayuda                       │
 ├────────────────────────────────────────────────────────────┤
