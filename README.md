@@ -1,4 +1,4 @@
-# GeoChemImp — Diagrama del Warren Index (2007)
+# AlterChem — Diagrama del Warren Index (2007)
 
 Programa con interfaz gráfica en español para el
 **diagrama del Warren Index (2007)**: (2Ca + Na + K)/Al (molar) vs
