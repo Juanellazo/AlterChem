@@ -4,8 +4,8 @@ Programa con interfaz gráfica en español para el
 **diagrama del Warren Index (2007)**: (2Ca + Na + K)/Al (molar) vs
 K/Al (molar), con los puntos de referencia mineralógicos
 (albita-plagioclasa, caolinita-clorita, feldespato potásico-biotita,
-K-mica, Na-smectita), la elipse de *Illite* y las guías de pérdida
-de Na-Ca — todos calculados a partir de los mayores (moles).
+K-mica, Na-smectita), la elipse de *Illita* y las guías de pérdida
+de Na-Ca — todos calculados a partir de elementos mayores (moles).
 
 <p align="center">
   <img src="img/vista_previa_gui.png" width="49%" alt="Vista previa de la interfaz">
@@ -17,7 +17,7 @@ de Na-Ca — todos calculados a partir de los mayores (moles).
   molar, calculado automáticamente a partir de los óxidos presentes.
 - **Puntos de referencia mineralógicos** (albita/plagioclasa,
   caolinita/clorita, feldespato potásico/biotita, K-mica,
-  Na-smectita), elipse de *Illite*, guías *Na-Ca Loss* y
+  Na-smectita), elipse de *Illita*, guías *Na-Ca Loss* y
   *Plagioclase+Albite+K-Feldspar* — conmutables desde *Opciones*.
 - **Datos por grupo**: cada grupo se dibuja con su propio color y
   marcador, y va a la leyenda.
